@@ -1,6 +1,6 @@
-Xenogears was the first game in the series.
+Xenogears was the first game in the Xeno series.
 
-[[text]()](https://en.wikipedia.org/wiki/Xenogears)
+[Wikipedia](https://en.wikipedia.org/wiki/Xenogears)
 
 * [[Characters]]
 * [[Plot]]
