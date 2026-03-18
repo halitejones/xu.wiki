@@ -15,7 +15,7 @@ Below this line is an exercise in making a copy of the chaos2 page.
 ***
 
 ***
-
+ Toc
 
 ## Xenogears - Character Timeline
 
