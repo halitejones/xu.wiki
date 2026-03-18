@@ -8,3 +8,11 @@ Xenogears Timeline
 (https://www.reddit.com/r/Xenoblade_Chronicles/s/a15y4RAoPI)
 
 * [chaos2 dot org] (https://chaos2.org/ff/xeno/pw-chartime.shtml)
+
+
+Below this line is an exercise in making a copy of the chaos2 page.
+
+***
+
+***
+
